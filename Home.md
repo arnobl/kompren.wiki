@@ -13,6 +13,8 @@ The alternative consists of getting a [standard Eclipse](http://www.eclipse.org/
 
 To install Kompren, the following update should be used: http://www.kermeta.org/kompren/update/
 
+Development bundles are available on the [Kompren Jenkins](https://ci.inria.fr/kompren/).
+
 ### Description
 
 Model slicing is a model comprehension technique inspired by program slicing. The process of model slicing involves extracting a subset of model elements which represent a model slice. The model slice may vary depending on the intended purpose. For example, when seeking to understand a large class diagram, extracting from a class diagram a subset composed of all the dependencies of a particular class of interest may help. For another comprehension purpose one might want a flat view of all references and attributes inherited by a class of interest.
