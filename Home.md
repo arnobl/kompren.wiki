@@ -26,12 +26,14 @@ The Kermeta implementation of Kompren is distributed under the terms of the GNU 
 
 You can refer to this SoSyM paper:
 
-`@ARTICLE{BLO12b,`
-  `author = {Arnaud Blouin and Benoit Combemale and Benoit Baudry and Olivier Beaudoux},`
-  `title = {Kompren: Modeling and Generating Model Slicers},`
-  `journal = {Software and Systems Modeling (SoSyM)},`
-  `year = {2012},`
-  `pages={1-17},`
-  `publisher = {Springer-Verlag}`
+`@ARTICLE{BLO12b,`<br/>
+  `author = {Arnaud Blouin and Benoit Combemale and Benoit Baudry and Olivier Beaudoux},`<br/>
+  `title = {Kompren: Modeling and Generating Model Slicers},`<br/>
+  `journal = {Software and Systems Modeling (SoSyM)},`<br/>
+  `year = {2012},`<br/>
+  `pages={1-17},`<br/>
+  `publisher = {Springer-Verlag}`<br/>
 `}`
+
+
 
