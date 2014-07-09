@@ -1,0 +1,25 @@
+### Kompren User Guide
+
+* [Requirements and Installation](https://github.com/arnobl/kompren/wiki/Home#Requirements and Installation)
+* [Description](https://github.com/arnobl/kompren/wiki/Home#description)
+* [How to cite Kompren?](https://github.com/arnobl/kompren/wiki/Home#citeKompren)
+
+
+### Requirements and Installation
+To run latexdraw, Java 7 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
+
+The [Eclipe Modeling platform](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunar) (version 4.3 at least) is also required.
+The alternative consists of getting a [standard Eclipse](http://www.eclipse.org/downloads/) to then install using their update site: [EMF](http://www.eclipse.org/modeling/emf/), [Xtend] (http://www.eclipse.org/xtend/download.html), and [Kermeta3](http://www.kermeta.org/k3/update/)
+
+To install Kompren, the following update should be used: http://www.kermeta.org/kompren/update/
+
+### Description
+
+Model slicing is a model comprehension technique inspired by program slicing. The process of model slicing involves extracting a subset of model elements which represent a model slice. The model slice may vary depending on the intended purpose. For example, when seeking to understand a large class diagram, extracting from a class diagram a subset composed of all the dependencies of a particular class of interest may help. For another comprehension purpose one might want a flat view of all references and attributes inherited by a class of interest.
+
+
+Kompren is a DSML to model model slicers for a particular domain (captured in a metamodel). The knowledge gained from practical experience and current model slicers, lead to the design choices of the Kompren language. The primary objective of Kompren is the selection of classes and properties in an input metamodel. Kompren promotes the definition of slicers that slice all necessary elements to make the slice a valid instance of the input metamodel. Kompren also facilitates the relaxation of the conformance required by the input metamodel. Kompren offers a set of language features to generate model slicers that can still be parameterized to process the model slice for a specific purpose. The different characteristics of Kompren tackle two goals for our generative approach: automatically building model slicers for any DSML; have model slicers that can extract different forms of slices, depending on the purpose of the slice.
+
+The Kermeta implementation of Kompren is distributed under the terms of the GNU General Public License and the EPL license.
+
+### How to cite Kompren?
