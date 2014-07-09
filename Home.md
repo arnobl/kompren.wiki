@@ -2,7 +2,7 @@
 
 * [Requirements and Installation](https://github.com/arnobl/kompren/wiki/Home#Requirements and Installation)
 * [Description](https://github.com/arnobl/kompren/wiki/Home#description)
-* [How to cite Kompren?](https://github.com/arnobl/kompren/wiki/Home#citeKompren)
+* [How to cite Kompren?](https://github.com/arnobl/kompren/wiki/Home#How to cite Kompren?)
 
 
 ### Requirements and Installation
