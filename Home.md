@@ -1,8 +1,8 @@
 ### Kompren User Guide
 
-* [Requirements and Installation](https://github.com/arnobl/kompren/wiki/Home#Requirements and Installation)
+* [Requirements and Installation](https://github.com/arnobl/kompren/wiki/Home#requirements-and-installation)
 * [Description](https://github.com/arnobl/kompren/wiki/Home#description)
-* [How to cite Kompren?](https://github.com/arnobl/kompren/wiki/Home#How to cite Kompren?)
+* [How to cite Kompren?](https://github.com/arnobl/kompren/wiki/Home#how-to-cite-Kompren)
 
 
 ### Requirements and Installation
@@ -23,3 +23,15 @@ Kompren is a DSML to model model slicers for a particular domain (captured in a 
 The Kermeta implementation of Kompren is distributed under the terms of the GNU General Public License and the EPL license.
 
 ### How to cite Kompren?
+
+You can refer to this SoSyM paper:
+
+`@ARTICLE{BLO12b,`
+  `author = {Arnaud Blouin and Benoit Combemale and Benoit Baudry and Olivier Beaudoux},`
+  `title = {Kompren: Modeling and Generating Model Slicers},`
+  `journal = {Software and Systems Modeling (SoSyM)},`
+  `year = {2012},`
+  `pages={1-17},`
+  `publisher = {Springer-Verlag}`
+`}`
+
