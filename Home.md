@@ -2,14 +2,18 @@
 
 * [Requirements and Installation](https://github.com/arnobl/kompren/wiki/Home#requirements-and-installation)
 * [Description](https://github.com/arnobl/kompren/wiki/Home#description)
-* [How to cite Kompren?](https://github.com/arnobl/kompren/wiki/Home#how-to-cite-Kompren)
+* [Cite Kompren](https://github.com/arnobl/kompren/wiki/Home#cite-Kompren)
+* [Create a new Kompren Model Slicer](https://github.com/arnobl/kompren/wiki/Home#create-a-new-kompren-model-slicer)
 
 
 ### Requirements and Installation
 To run latexdraw, Java 7 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
 
 The [Eclipe Modeling platform](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunar) (version 4.3 at least) is also required.
-The alternative consists of getting a [standard Eclipse](http://www.eclipse.org/downloads/) to then install using their update site: [EMF](http://www.eclipse.org/modeling/emf/), [Xtend] (http://www.eclipse.org/xtend/download.html), and [Kermeta3](http://www.kermeta.org/k3/update/)
+The alternative consists of getting a [standard Eclipse](http://www.eclipse.org/downloads/) to then install using their update site: [EMF](http://www.eclipse.org/modeling/emf/), [Xtend] (http://www.eclipse.org/xtend/download.html), and [Kermeta3](http://www.kermeta.org/k3/update/).
+
+The use of Maven is also strongly recommended to easily add the required dependencies. Maven can be used within Eclipse using the Maven Eclipse plugin or in command line (e.g. mvn eclipse:eclipse for configurating your project using the POM file).
+If you do not want to use Maven, you can add the dependencies manually (project properties -> add library -> find the required jar files in your Eclipse installation, or convert your project as a plugin project to edit the manifest and its dependencies).
 
 To install Kompren, the following update should be used: http://www.kermeta.org/kompren/update/
 
@@ -24,7 +28,7 @@ Kompren is a DSML to model model slicers for a particular domain (captured in a 
 
 The Kermeta implementation of Kompren is distributed under the terms of the GNU General Public License and the EPL license.
 
-### How to cite Kompren?
+### Cite Kompren
 
 You can refer to this SoSyM paper:
 
@@ -40,4 +44,11 @@ You can refer to this SoSyM paper:
 `}`
 
 
+### Create a new Kompren Model Slicer
+
+You have to use Eclipse as described in the [first section](https://github.com/arnobl/kompren/wiki/Home#requirements-and-installation).
+Then, follow these steps:<br/>
+1. create a Java project<br/>
+2. Add the XText nature (and the Maven one if you use Maven)<br/>
+3. add the dependencies to the project (EMF, Xtend, Kermeta3, or anything else you depend on)<br/>
 
