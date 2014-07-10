@@ -48,7 +48,6 @@ You can refer to this SoSyM paper:
 
 You have to use Eclipse as described in the [first section](https://github.com/arnobl/kompren/wiki/Home#requirements-and-installation).
 Then, follow these steps:<br/>
-1. create a Java project<br/>
-2. Add the XText nature (and the Maven one if you use Maven)<br/>
-3. add the dependencies to the project (EMF, Xtend, Kermeta3, or anything else you depend on)<br/>
+1. Get a [template of Kompren project from github](https://github.com/arnobl/kompren/tree/master/kompren-examples/eclipseProjectTemplate) to be imported in Eclipse. This template project also contains a POM file that defines the dependencies and the compilation process.<br/>
+2. The Kompren model slicer can be found in the folder `src/main/model`. While editing this model, the Xtend code is automatically generated in the folder `src/main/kompren-gen`. Do not edit these files. These Xtend classes are then automatically compiled in Java in the folder `src/main/xtend-main`. **A current Eclipse (or Xtend) bug does not permit the Xtend classes to be automatically compiled when these class files are not open in the Eclipse editor (?!). So, when editing a Kompren slicer, the generated Xtend files should be opened in tabs.**
 
