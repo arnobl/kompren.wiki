@@ -5,6 +5,10 @@
 * [Cite Kompren](https://github.com/arnobl/kompren/wiki/Home#cite-Kompren)
 * [Create a new Kompren Model Slicer](https://github.com/arnobl/kompren/wiki/Home#create-a-new-kompren-model-slicer)
 
+### Video Demonstration
+
+[![video](http://people.irisa.fr/Arnaud.Blouin/files/screenshotKompren.png)](http://people.irisa.fr/Arnaud.Blouin/files/komprenTutorial.webm)
+
 ### Requirements and Installation
 To run latexdraw, Java 7 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
 
