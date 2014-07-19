@@ -7,8 +7,10 @@
 
 ### Video Demonstration
 
+The following video is dedicated to the MODELS'14 demonstration track. It explains how to start with Kompren by notably describing how to create a model slicer.<br/>
+
 Click on the following picture to start or download the video.<br/>
-If you cannot read webm videos within you browser, update it or download the video to read it with VLC.
+If you cannot read Webm videos within you browser, update it or download the video to read it with VLC.
 
 [![video](http://people.irisa.fr/Arnaud.Blouin/files/screenshotKompren.png)](http://people.irisa.fr/Arnaud.Blouin/files/komprenTutorial.webm)
 
