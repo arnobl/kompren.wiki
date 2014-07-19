@@ -7,6 +7,9 @@
 
 ### Video Demonstration
 
+Click on the following picture to start or download the video.<br/>
+If you cannot read webm videos within you browser, update it or download the video to read it with VLC.
+
 [![video](http://people.irisa.fr/Arnaud.Blouin/files/screenshotKompren.png)](http://people.irisa.fr/Arnaud.Blouin/files/komprenTutorial.webm)
 
 ### Requirements and Installation
