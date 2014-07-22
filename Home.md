@@ -15,6 +15,11 @@ If you cannot read Webm videos within your browser, update it or download the vi
 
 [![video](http://people.irisa.fr/Arnaud.Blouin/files/screenshotKompren.png)](http://people.irisa.fr/Arnaud.Blouin/files/komprenTutorial.webm)
 
+The 3 model slicers of the demonstration are:
+* [Metamodel footprinter](https://github.com/arnobl/kompren/tree/master/kompren-examples/examples.k3TransfoFootprint)
+* [Metamodel pruner](https://github.com/arnobl/kompren/tree/master/kompren-examples/examples.strictEcore)
+* [Metamodel Visualization](https://github.com/arnobl/kompren/tree/master/explen/org.inria.diverse.kompren.explen.slicer)
+
 ### Requirements and Installation
 To run latexdraw, Java 7 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
 
