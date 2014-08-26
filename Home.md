@@ -57,6 +57,8 @@ You can refer to this SoSyM paper:
   `publisher = {Springer-Verlag}`<br/>
 `}`
 
+Applications of Kompren:<br/>
+[_Slicing-based Techniques for Visualizing Large Metamodels_, Arnaud Blouin, Naouel Moha, Benoit Baudry, Houari Sahraoui, VISSOFT'14 NIER Track, 2014](http://hal.inria.fr/docs/01/05/62/17/PDF/vissoft14Blouin.pdf)
 
 ### Create a new Kompren Model Slicer
 
