@@ -5,6 +5,7 @@
 * [Cite Kompren](https://github.com/arnobl/kompren/wiki/Home#cite-Kompren)
 * [Create a new Kompren Model Slicer](https://github.com/arnobl/kompren/wiki/Home#create-a-new-kompren-model-slicer)
 * [Examples of Kompren Slicers](https://github.com/arnobl/kompren/wiki/Home#examples-of-kompren-slicers)
+* [Visualising Metamodels with Explen](https://github.com/arnobl/kompren/wiki/Home#visualising-metamodels-with-explen)
 
 ### Video Demonstration
 
@@ -70,3 +71,11 @@ Then, follow these steps:<br/>
 ### Examples of Kompren Slicers
 
 We developed several examples of model slicers [stored on our github repository](https://github.com/arnobl/kompren/tree/master/kompren-examples).
+
+### Visualising Metamodels with Explen
+
+Explen is a metamodel visualiser developed to illustrated the benefits of slicing metamodels to understand them.
+This visualiser embeds slicing-based visualisation features developed on the top of Kompren.
+These features permit to show the inheritance or sub-inheritance tree of a given class.
+Another feature permit to prune a minimal metamodel from a given class.
+[Explen is freely available (Java 8 required)](http://people.irisa.fr/Arnaud.Blouin/files/fr.inria.diverse.kompren.explen-3.0.0-SNAPSHOT-bin.zip).
