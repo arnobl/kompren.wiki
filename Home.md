@@ -79,3 +79,7 @@ This visualiser embeds slicing-based visualisation features developed on the top
 These features permit to show the inheritance or sub-inheritance tree of a given class.
 Another feature permit to prune a minimal metamodel from a given class.
 [Explen is freely available (Java 8 required)](http://people.irisa.fr/Arnaud.Blouin/files/fr.inria.diverse.kompren.explen-3.0.0-SNAPSHOT-bin.zip).
+
+![Explen](http://people.irisa.fr/Arnaud.Blouin/files/explen.png)
+
+All the code is available [on github](https://github.com/arnobl/kompren/tree/master/explen).
