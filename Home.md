@@ -9,7 +9,7 @@
 
 ### Video Demonstration
 
-The following video is dedicated to the MODELS'14 demonstration track. It explains how to start with Kompren and describes how to create a model slicer.<br/>
+The following video explains how to start with Kompren and describes how to create a model slicer. There is no sound yet, so it is advised to read papers on Kompren or to look at examples before watching it.<br/>
 
 Click on the following picture to start or download the video.<br/>
 If you cannot read Webm videos within your browser, update it or download the video to read it with VLC.
@@ -79,6 +79,8 @@ This visualiser embeds slicing-based visualisation features developed on the top
 These features permit to show the inheritance or sub-inheritance tree of a given class.
 Another feature permit to prune a minimal metamodel from a given class.
 [Explen is freely available (Java 8 required)](http://people.irisa.fr/Arnaud.Blouin/files/fr.inria.diverse.kompren.explen-3.0.0-SNAPSHOT-bin.zip).
+
+This prototype can load ecore metamodels (using the button load or by drag-and-dropping them into the viewer.
 
 ![Explen](http://people.irisa.fr/Arnaud.Blouin/files/explen.png)
 
