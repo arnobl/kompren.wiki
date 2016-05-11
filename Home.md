@@ -22,8 +22,6 @@ The 3 model slicers of the demonstration are:
 * [Metamodel Visualization](https://github.com/arnobl/kompren/tree/master/explen/org.inria.diverse.kompren.explen.slicer)
 
 ### Requirements and Installation
-To run latexdraw, Java 7 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
-
 The simplest way to use Kompren is to [download the Diverse Studio](https://ci.inria.fr/diverse-commons/job/diverse-studio/) (an Eclipse IDE supplemented with all the required plugins).
 
 Otherwise, you can install manually the required plugins into our Eclipse (version 4.3 at least) using update sites: [EMF](http://www.eclipse.org/modeling/emf/), [Xtend] (http://www.eclipse.org/xtend/download.html), and [Kermeta3](http://www.kermeta.org/k3/update/).
@@ -31,7 +29,7 @@ Otherwise, you can install manually the required plugins into our Eclipse (versi
 The use of Maven is also strongly recommended to easily add the required dependencies. Maven can be used within Eclipse using the Maven Eclipse plugin or in command line (e.g. mvn eclipse:eclipse for configurating your project using the POM file).
 If you do not want to use Maven, you can add the dependencies manually (project properties -> add library -> find the required jar files in your Eclipse installation, or convert your project as a plugin project to edit the manifest and its dependencies).
 
-To install Kompren, the following update should be used: http://www.kermeta.org/kompren/update/
+To install Kompren, the following update should be used: https://ci.inria.fr/kompren/view/Core/job/fr.inria.diverse.kompren.manifestfirst_master/lastSuccessfulBuild/artifact/kompren-releng/fr.inria.diverse.kompren.p2updatesite/target/site/
 
 Development bundles are available on the [Kompren Jenkins](https://ci.inria.fr/kompren/).
 
